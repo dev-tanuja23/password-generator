@@ -1,0 +1,57 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(20, 6, 26);
+}
+
+main{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(90, 89, 91);
+    border-radius: 15px;
+    box-shadow:0 10px 30px rgba(246, 238, 238, 0.35);
+    gap: 10px;
+    padding: 20px;
+}
+
+button{
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+    width: 100%;
+    transition: 0.3s;
+    padding:12px;
+}
+
+input{  
+width: 100%;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#message{
+    height:20px;
+    color:black;
+    font-weight:bold;
+}
+h1{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.gp{
+    background-color: aliceblue;
+}
+
+.cp{
+    background-color: aliceblue
+}
